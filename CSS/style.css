@@ -1,0 +1,131 @@
+/*Общее оформление*/
+@font-face {
+    font-family: "jura";
+    src: url(../font/Pangolin-Regular.ttf);
+}
+h1 {
+    font-family: "jura";
+    margin-top: 45px;
+    font-size: 50px;
+    padding-right: 80px;
+    color:  #e373ff;
+    
+}
+@font-face {
+    font-family: "Bold";
+    src: url(../игрушки/Jura-Medium.ttf);
+}
+h2, h3{
+    font-family: "Bold";
+    padding-top: 10px;
+    font-size: 35px;
+}
+@font-face {
+    font-family: "jur";
+    src: url(../font/Jura-VariableFont_wght.ttf);
+}
+* {
+    color:  #e51fff;
+    text-align: center;
+    margin: 0px;
+    font-size: 25px;
+}
+
+/*Шапка*/
+.header{
+     background-color: #d2deff; 
+    border-bottom: 2px solid #ffffff;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.header img {
+    border-radius: 80px;
+    padding: 10px;
+    margin-left: 10px;
+}
+.header a{
+    text-decoration: none;
+}
+.header li {
+    list-style-type: none;
+    
+}
+.header ul {
+    padding-left: 200px;
+    margin-top:25px ;
+    margin-bottom: 15px;
+}
+
+.header .find{
+    padding-top: 50px;
+}
+.but {
+    border: none;
+    border-radius: 5px;
+    background-color:  #d755ff;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+}
+.but:hover{
+    background-color: rgb(224, 121, 255);
+    cursor: grab;
+}
+/*О мастерской*/
+#about {
+    background-image: url('../media/Звбелыйфон.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px 0;
+    
+}
+.Companys {
+    background-color: #a9b6ff4d ;
+    padding: 20px;
+    border-radius: 20px; 
+    margin: 0 auto;
+    max-width: 90%; 
+}
+
+.Company{
+    background-color: white;
+    margin-left: 300px;
+    margin-right: 300px;
+    border-radius: 26px;
+    box-shadow: 0px 1px 30px rgb(242, 93, 255);
+}
+.Company p{
+    color: rgb(72, 92, 122);
+    font-size: 25px;
+}
+.Company h3{
+    color:  #ce0de7;
+    font-size: 30px;
+}
+.Company .loog {
+    border-radius: 50%;
+    padding: 10px;
+}
+.works {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.work-item img {
+    max-width: 100%;
+    height: auto;
+    display: block; 
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0px 1px 20px #7577db;
+    margin-bottom: 30px;
+}
+/*Подвал*/
+.footer {
+     background-color: #d2deff;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+}
+.footer p{
+    margin: 20px;
+    
+}
