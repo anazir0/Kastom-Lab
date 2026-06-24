@@ -17,11 +17,11 @@ h1 {
 }
 h2{
     font-family: "Bold";
-    font-size: 40px;
+    font-size: 45px;
 }
 h3{
     font-family: "Bold";
-    font-size: 30px;
+    font-size: 35px;
 
 }
 @font-face {
@@ -73,17 +73,17 @@ h3{
 .but {
     border: none;
     border-radius: 5px;
-    background-color:  #a95eff;
+    background-color:  #b575ff;
     color: rgb(255, 255, 255);
     font-size: 30px;
 }
 .but:hover{
-    background-color: #b778ff;
-    cursor: grab;
+    background-color: #c99aff;
+    cursor: pointer;
 }
 /*О мастерской*/
 #about {
-    background-image: url('../media/Звбелыйфон.jpg');
+    background-image: url('../media/ФОНКАСТОМЛАБ.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -134,9 +134,13 @@ h3{
     box-shadow: 0px 1px 20px #7577db;
     margin-bottom: 30px;
 }
+.work-item img:hover{
+    cursor: pointer;
+    box-shadow: 0px 1px 40px #7577db;
+}
 /*Услуги*/
 #about2 {
-    background-image: url('../media/Звбелыйфон.jpg');
+    background-image: url('../media/ФОНКАСТОМЛАБ.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -157,12 +161,23 @@ h3{
     font-size: 25px;
     
 }
+.but {
+    border: none;
+    border-radius: 5px;
+    background-color:  #b575ff;
+    color: rgb(255, 255, 255);
+    font-size: 35px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.but:hover{
+    background-color: #c99aff;
+    cursor: pointer;
+}
 .Deviz a{
     text-decoration: none;
-    max-width: 100%;
-    height: auto;
-    display: block; 
-    margin: 0 auto;
+    color:  #a95eff;
 }
 .Deviz{
     padding-top: 170px;
@@ -189,26 +204,41 @@ h3{
     padding-left: 30px;
 }
 .imgKatalog{
-    box-shadow: 0px 1px 20px #fb86ff;
+    box-shadow: 0px 1px 30px #fb86ff;
     border-radius: 20px;
     margin: 20px;
     margin-left: 80px;
     margin-right: 60px;
+}
+.imgKatalog:hover{
+    cursor: pointer;
+    box-shadow: 0px 1px 50px #f700ff;
+    background-color:#fb86ff ;
 }
 .imgKatalog2 {
-    box-shadow: 0px 1px 20px #3d3aff;
+    box-shadow: 0px 1px 30px #3d3aff;
     border-radius: 20px;
     margin: 20px;
     margin-left: 80px;
     margin-right: 60px;
 }
+.imgKatalog2:hover{
+    cursor: pointer;
+    box-shadow: 0px 1px 50px #0400ff;
+    background-color:#3d3aff ;
+}
 .imgKatalog3 {
-    box-shadow: 0px 1px 20px #ff2222;
+    box-shadow: 0px 1px 30px #ff2222;
     border-radius: 20px;
     margin-bottom: -13px;
     margin: 20px;
     margin-left: 80px;
     margin-right: 60px;
+}
+.imgKatalog3:hover{
+    cursor: pointer;
+    box-shadow: 0px 1px 50px #ff0000;
+    background-color:#ff2222 ;
 }
 .Price{
     background-color: #fdceff;
@@ -228,7 +258,79 @@ h3{
     margin-right: 90px;
     border-radius: 6px;
 }
-
+/*Адреса*/
+#about3 {
+    background-image: url('../media/ФОНКАСТОМЛАБ.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px 0;
+}
+.Info {
+    background-color: #a9b6ff4d ;
+    padding: 20px;
+    border-radius: 20px; 
+    margin: 0 auto;
+    max-width: 90%;
+    
+}
+.Info span{
+    color: rgb(72, 92, 122);
+}
+.Inf{
+    background-color: white;
+    border-radius: 26px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 20px;
+}
+.geo {
+    box-shadow: 0px 1px 20px #7577db;
+}
+.U{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.Y{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-bottom: 35px;
+}
+/*Форма входа и регистрации*/
+#about4 {
+    background-image: url('../media/ФОНКАСТОМЛАБ.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.Log-in{
+    background-color: #a9b6ff4d ;
+    padding: 20px;
+    border-radius: 20px; 
+    margin: 0 auto;
+    max-width: 90%;
+}
+.form{
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.6); 
+    padding: 30px;
+    border-radius: 15px;   
+    width: 100%;
+    max-width: 400px;  
+    margin-bottom: 20px;   
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    text-align: center;
+}
+ input {
+        width: 80%;          
+        padding: 10px;
+        margin-bottom: 15px;    
+        border: 1px solid #999;
+        border-radius: 5px;
+        display: inline-block;
+        }
 /*Подвал*/
 .footer {
      background-color: #d2deff;
@@ -237,5 +339,5 @@ h3{
 }
 .footer p{
     margin: 20px;
-    
+    color: rgb(72, 92, 122);
 }
