@@ -6,7 +6,7 @@
 h1 {
     font-family: "jura";
     margin-top: 45px;
-    font-size: 50px;
+    font-size: 60px;
     padding-right: 80px;
     color:  #a95eff;
     
@@ -15,10 +15,14 @@ h1 {
     font-family: "Bold";
     src: url(../игрушки/Jura-Medium.ttf);
 }
-h2, h3{
+h2{
     font-family: "Bold";
-    padding-top: 10px;
-    font-size: 35px;
+    font-size: 40px;
+}
+h3{
+    font-family: "Bold";
+    font-size: 30px;
+
 }
 @font-face {
     font-family: "jur";
@@ -34,7 +38,7 @@ h2, h3{
 /*Шапка*/
 .header{
      background-color: #d2deff; 
-    border-bottom: 2px solid #ffffff;
+    border: 4px solid  #a95eff;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
 }
@@ -44,20 +48,26 @@ h2, h3{
     padding: 10px;
     margin-left: 10px;
 }
+.header h2{
+    font-size:45px;
+}
 .header a{
     text-decoration: none;
+    
 }
 .header li {
     list-style-type: none;
     
 }
 .header ul {
-    padding-left: 200px;
     margin-top:25px ;
     margin-bottom: 15px;
+    margin-left: 140px;
+    border-left:3px solid #a95eff;
 }
 
 .header .find{
+    margin-left: 300px;
     align-self: center;
 }
 .but {
@@ -98,10 +108,14 @@ h2, h3{
 .Company p{
     color: rgb(72, 92, 122);
     font-size: 25px;
+    padding-bottom: 15px;
+    border-bottom:3px solid #a95eff;
+    margin-left: 50px;
+    margin-right: 50px;
 }
 .Company h3{
     color:  #a95eff;
-    font-size: 30px;
+    margin-top: -15px;
 }
 .Company .loog {
     border-radius: 50%;
@@ -120,6 +134,101 @@ h2, h3{
     box-shadow: 0px 1px 20px #7577db;
     margin-bottom: 30px;
 }
+/*Услуги*/
+#about2 {
+    background-image: url('../media/Звбелыйфон.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+.Services{
+    background-color: #a9b6ff4d ;
+    padding: 20px;
+    border-radius: 20px; 
+    margin: 0 auto;
+    max-width: 90%; 
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}
+.Services p{
+    color: rgb(72, 92, 122);
+    font-size: 25px;
+    
+}
+.Deviz a{
+    text-decoration: none;
+    max-width: 100%;
+    height: auto;
+    display: block; 
+    margin: 0 auto;
+}
+.Deviz{
+    padding-top: 170px;
+    margin-left: 50px;
+    margin-right: 50px;
+    text-align: justify;
+}
+.Katalog {
+    border-left: 3px solid #a95eff;
+    padding-bottom: 20px;
+    padding-top: 10px;
+}
+
+.Katalog .Katalog-item{
+    margin-left: 40px;
+    margin-right: 40px;
+    background-color: white;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.txtKatalog{
+    margin-top: 50px;
+    padding-left: 30px;
+}
+.imgKatalog{
+    box-shadow: 0px 1px 20px #fb86ff;
+    border-radius: 20px;
+    margin: 20px;
+    margin-left: 80px;
+    margin-right: 60px;
+}
+.imgKatalog2 {
+    box-shadow: 0px 1px 20px #3d3aff;
+    border-radius: 20px;
+    margin: 20px;
+    margin-left: 80px;
+    margin-right: 60px;
+}
+.imgKatalog3 {
+    box-shadow: 0px 1px 20px #ff2222;
+    border-radius: 20px;
+    margin-bottom: -13px;
+    margin: 20px;
+    margin-left: 80px;
+    margin-right: 60px;
+}
+.Price{
+    background-color: #fdceff;
+    margin-left: 90px;
+    margin-right: 90px;
+    border-radius: 6px;
+}
+.Price2{
+    background-color: #cccbff;
+    margin-left: 90px;
+    margin-right: 90px;
+    border-radius: 6px;
+}
+.Price3{
+    background-color: #ffabab;
+    margin-left: 90px;
+    margin-right: 90px;
+    border-radius: 6px;
+}
+
 /*Подвал*/
 .footer {
      background-color: #d2deff;
